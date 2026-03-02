@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Edebiyat Dönemleri</title>
+
+<style>
+body{font-family:Arial;margin:0;background:#f2f2f2;}
+header{background:#8b0000;color:white;text-align:center;padding:25px;}
+nav{background:#333;padding:15px;text-align:center;}
+nav a{color:white;margin:20px;font-size:18px;text-decoration:none;}
+nav a:hover{color:gold;}
+.container{width:80%;margin:auto;padding:40px;}
+
+.card{
+background:white;
+padding:25px;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+button{
+margin-top:15px;
+padding:8px 15px;
+background:#8b0000;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{background:#a40000;}
+
+.siir-kutu{
+display:none;
+margin-top:15px;
+padding:15px;
+background:#fff8dc;
+border-left:5px solid #8b0000;
+border-radius:8px;
+}
+</style>
+
+<script>
+function goster(id){
+var kutu=document.getElementById(id);
+if(kutu.style.display==="none"){
+kutu.style.display="block";
+}else{
+kutu.style.display="none";
+}
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Türk Edebiyatı Dönemleri</h1>
+</header>
+
+<nav>
+<a href="index.html">Ana Sayfa</a>
+<a href="donemler.html">Edebiyat Dönemleri</a>
+<a href="sairler.html">Şairler ve Şiirler</a>
+</nav>
+
+<div class="container">
+
+<!-- İslamiyet Öncesi -->
+<div class="card">
+<h2>İslamiyet Öncesi Türk Edebiyatı</h2>
+<p>Koşuk, sagu ve destan önemli türlerdir.</p>
+
+<button onclick="goster('d1')">Örnek Şiir Göster</button>
+
+<div id="d1" class="siir-kutu">
+Alp Er Tunga öldü mü<br>
+Issız ajun kaldı mı<br>
+Ödlek öçün aldı mı<br>
+Şimdi yürek yırtılır<br>
+Zaman fırsat gözetti<br>
+Gizli tuzak uzattı<br>
+Beyler beyini azıttı<br>
+Kaçan nasıl kurtulur...
+
+</div>
+</div>
+
+<!-- Divan -->
+<div class="card">
+<h2>Divan Edebiyatı</h2>
+<p>Aruz ölçüsü kullanılmış, sanatlı dil tercih edilmiştir.</p>
+
+<button onclick="goster('d2')">Örnek Şiir Göster</button>
+
+<div id="d2" class="siir-kutu">
+Su kasidesinden (Fuzuli):<br><br>
+Saçma ey göz eşkden gönlümdeki odlara su<br>
+Kim bu denlü dutuşan odlara kılmaz çare su
+</div>
+</div>
+
+<!-- Tanzimat -->
+<div class="card">
+<h2>Tanzimat Edebiyatı</h2>
+<p>Roman, tiyatro ve makale gibi yeni türler ortaya çıkmıştır.</p>
+
+<button onclick="goster('d3')">Örnek Şiir Göster</button>
+
+<div id="d3" class="siir-kutu">
+Namık Kemal - Hürriyet Kasidesi:<br><br>
+Vatanın bağrına düşman dayadı hançerini<br>
+Yok mudur kurtaracak bahtı kara maderini?
+</div>
+</div>
+
+<!-- Cumhuriyet -->
+<div class="card">
+<h2>Cumhuriyet Dönemi</h2>
+<p>Dil sadeleşmiş ve halk için eserler yazılmıştır.</p>
+
+<button onclick="goster('d4')">Örnek Şiir Göster</button>
+
+<div id="d4" class="siir-kutu">
+Orhan Veli:<br><br>
+Anlatamıyorum...<br>
+Ağlasam sesimi duyar mısınız mısralarımda?
+</div>
+</div>
+
+</div>
+
+</body>
+</html>

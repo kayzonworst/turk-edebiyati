@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Şairler ve Şiirler</title>
+
+<style>
+body{font-family:Arial;margin:0;background:#f2f2f2;}
+header{background:#8b0000;color:white;text-align:center;padding:25px;}
+nav{background:#333;padding:15px;text-align:center;}
+nav a{color:white;margin:20px;font-size:18px;text-decoration:none;}
+nav a:hover{color:gold;}
+.container{width:80%;margin:auto;padding:40px;}
+
+.card{
+background:white;
+padding:25px;
+margin-bottom:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+img{width:200px;border-radius:10px;}
+
+button{
+margin-top:15px;
+padding:8px 15px;
+background:#8b0000;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{background:#a40000;}
+
+.siir-kutu{
+display:none;
+margin-top:15px;
+padding:15px;
+background:#fff8dc;
+border-left:5px solid #8b0000;
+border-radius:8px;
+}
+</style>
+
+<script>
+function goster(id){
+var kutu=document.getElementById(id);
+if(kutu.style.display==="none"){
+kutu.style.display="block";
+}else{
+kutu.style.display="none";
+}
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Önemli Türk Şairleri ve Şiirleri</h1>
+</header>
+
+<nav>
+<a href="index.html">Ana Sayfa</a>
+<a href="donemler.html">Edebiyat Dönemleri</a>
+<a href="sairler.html">Şairler ve Şiirler</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Nazım Hikmet</h2>
+<img src="nazimhikmet.jpg">
+<p>Toplumcu gerçekçi şiirin öncülerindendir.</p>
+<button onclick="goster('s1')">Örnek Şiir Göster</button>
+<div id="s1" class="siir-kutu">
+Yaşamak bir ağaç gibi tek ve hür<br>
+ve bir orman gibi kardeşçesine...
+</div>
+</div>
+
+<div class="card">
+<h2>Orhan Veli Kanık</h2>
+<img src="orhanvelikanik.jpg">
+<p>Garip akımının kurucularındandır.</p>
+<button onclick="goster('s2')">Örnek Şiir Göster</button>
+<div id="s2" class="siir-kutu">
+İstanbul'u dinliyorum gözlerim kapalı<br>
+Önce hafiften bir rüzgar esiyor...
+</div>
+</div>
+
+<div class="card">
+<h2>Yunus Emre</h2>
+<img src="yunusemre.jpg">
+<p>Tasavvuf edebiyatının önemli ismidir.</p>
+<button onclick="goster('s3')">Örnek Şiir Göster</button>
+<div id="s3" class="siir-kutu">
+Sevelim sevilelim<br>
+Dünya kimseye kalmaz...
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
